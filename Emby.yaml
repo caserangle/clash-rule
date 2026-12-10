@@ -66,7 +66,7 @@ payload:
   - DOMAIN-SUFFIX,zhezhi.art
   - DOMAIN,v1.uhdnow.com
   - DOMAIN,v1-vod2.uhdnow.com
-  - DOMAIN,emby101.origamiart.uk
+  - DOMAIN-SUFFIX,origamiart.uk
   - IP-CIDR,95.161.76.100/32
   - IP-CIDR,218.205.94.150/32,no-resolve
   - IP-CIDR,108.181.0.21/32,no-resolve
