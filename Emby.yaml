@@ -68,6 +68,7 @@ payload:
   - DOMAIN,v1-vod2.uhdnow.com
   - DOMAIN-SUFFIX,origamiart.uk
   - DOMAIN-SUFFIX,louyumingdeshizhu.com
+  - DOMAIN-SUFFIX,origamiart.fun
   - IP-CIDR,95.161.76.100/32
   - IP-CIDR,218.205.94.150/32,no-resolve
   - IP-CIDR,108.181.0.21/32,no-resolve
